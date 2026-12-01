@@ -199,6 +199,34 @@
       "dedupe_key": "dracaena_marginata_indoor:2026-10-09:due",
       "sent_at": "2026-10-09T09:36:38.561868+02:00",
       "status": "sent"
+    },
+    {
+      "id": "telegram:1105:pilea_peperomioides_indoor:2026-10-11:due",
+      "plant_id": "pilea_peperomioides_indoor",
+      "dedupe_key": "pilea_peperomioides_indoor:2026-10-11:due",
+      "sent_at": "2026-12-01T20:12:44.746085+01:00",
+      "status": "sent"
+    },
+    {
+      "id": "telegram:1106:dracaena_marginata_indoor:2026-10-15:due",
+      "plant_id": "dracaena_marginata_indoor",
+      "dedupe_key": "dracaena_marginata_indoor:2026-10-15:due",
+      "sent_at": "2026-12-01T20:12:44.746085+01:00",
+      "status": "sent"
+    },
+    {
+      "id": "telegram:1107:ctenanthe_setosa_grey_star_indoor:2026-10-08:due",
+      "plant_id": "ctenanthe_setosa_grey_star_indoor",
+      "dedupe_key": "ctenanthe_setosa_grey_star_indoor:2026-10-08:due",
+      "sent_at": "2026-12-01T20:12:44.746085+01:00",
+      "status": "sent"
+    },
+    {
+      "id": "telegram:1108:balcony_plants_group:2026-10-11:due",
+      "plant_id": "balcony_plants_group",
+      "dedupe_key": "balcony_plants_group:2026-10-11:due",
+      "sent_at": "2026-12-01T20:12:44.746085+01:00",
+      "status": "sent"
     }
   ],
   "snoozes": [],
